@@ -63,8 +63,8 @@ A pasta `lib/` também tem `routes/app_routes.dart`, `models/viagem.dart` e as t
 1. Instale o [Flutter SDK](https://docs.flutter.dev/get-started/install).
 2. Clone o repositório e entre na pasta:
    ```bash
-   git clone https://github.com/JhonathannHenrique/app-produtos-flutter-jhonathan.git
-   cd app-produtos-flutter-jhonathan
+   git clone https://github.com/JhonathannHenrique/CatalogoProdutos-Flutter.git
+   cd CatalogoProdutos-Flutter
    ```
 3. Instale as dependências:
    ```bash
